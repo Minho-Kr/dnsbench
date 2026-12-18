@@ -63,4 +63,4 @@ Note: demo-broken replied but never with an answer: SERVFAIL for google.com
 
 ## 许可证
 
-Proprietary. All rights reserved. See LICENSE.
+可任选 [Apache License 2.0](LICENSE-APACHE) 或 [MIT License](LICENSE-MIT) 使用。

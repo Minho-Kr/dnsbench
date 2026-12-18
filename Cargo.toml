@@ -4,7 +4,7 @@ version = "0.1.0"
 edition = "2021"
 authors = ["Minho"]
 description = "Find the fastest DNS resolver for where you are, and check it for NXDOMAIN hijacking and DNSSEC"
-license = "LicenseRef-Proprietary"
+license = "MIT OR Apache-2.0"
 repository = "https://github.com/Minho-Kr/dnsbench"
 publish = false
 
